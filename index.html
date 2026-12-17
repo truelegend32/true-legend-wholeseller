@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TRUE LEGEND WHOLESELLER | Card Design Studio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">TRUE LEGEND</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a><a href="#portfolio">Portfolio</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>TRUE LEGEND WHOLESELLER</h1>
+
+        <p>
+            Turning your special moments into beautiful memories.
+            We create personalised cards with creativity and style.
+        </p>
+
+        <a class="btn"
+           href="https://wa.me/255698982518">
+            ORDER YOUR CARD
+        </a>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">OUR SERVICES</h2>
+
+        <div class="services">
+
+            <div class="service-card">
+                <h3>Birthday Cards</h3>
+                <p>Beautiful personalised birthday designs.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Graduation Cards</h3>
+                <p>Celebrate achievements in a special way.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Wedding Cards</h3>
+                <p>Elegant designs for memorable occasions.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Appreciation Cards</h3>
+                <p>Creative cards to express gratitude.</p>
+            </div>
+
+        </div>
+    </section>
+/* PORTFOLIO GALLERY */
+<div class="gallery">
+    <img src="{{ url_for('static', filename='images/advert.jpeg') }}" alt="Our Advertisement">
+</div>
+.portfolio {<div class="portfolio-contact">
+    <a href="https://wa.me/255698982518" target="_blank">
+        Order Your Card on WhatsApp
+    </a>
+</div>
+    background: #080808;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.gallery-item {
+    background: #151515;
+    border: 1px solid #493b13;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    border-color: #d4af37;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    color: #d4af37;
+    padding: 15px;
+    text-align: center;
+}
+    <section class="about" id="about">
+        <h2 class="section-title">ABOUT OUR STUDIO</h2>
+
+        <p>
+            TRUE LEGEND WHOLESELLER is a creative card design studio
+            dedicated to making personalised designs for your
+            memorable occasions. Creativity, quality and style
+            define our work.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">LET'S CREATE SOMETHING SPECIAL</h2>
+
+        <p>Have an idea for a card? Contact us today.</p>
+
+        <a class="btn"
+           href="https://wa.me/255698982518">
+            CHAT WITH US ON WHATSAPP
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 TRUE LEGEND WHOLESELLER. All rights reserved.</p>
+    </footer><div class="footer-content">
+    <h2>TRUE LEGEND WHOLESELLER</h2>
+    <p>Creative Designs. Beautiful Memories.</p>
+    <p>Specialists in designing cards for every occasion.</p>
+    <p>WhatsApp: 0698982518</p>
+    <p class="copyright">
+        &copy; 2026 TRUE LEGEND WHOLESELLER.
+        All Rights Reserved.
+    </p>
+</div>
+
+</body>
+</html>
